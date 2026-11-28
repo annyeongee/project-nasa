@@ -239,8 +239,8 @@ NASA(미국 항공우주국)는 전 세계적으로 잘 알려진 국가 기관�
 
 ## Contact
 - GitHub: https://github.com/annyeongee
-- Email: chae3929@gmail.com
-- LinkedIn: https://www.linkedin.com/in/dkssud-chaeyeon/
+- Email: annyeong.dev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/annyeongee/
 
 <br/>
 <br/>
