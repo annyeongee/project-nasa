@@ -1,7 +1,7 @@
 
 -----
 
-[README](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README.md) | [README_ja](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README_ja.md)
+[README](https://github.com/annyeongee/project-nasa/blob/main/README.md) | [README_ja](https://github.com/annyeongee/project-nasa/blob/main/README_ja.md)
 
 <br/>
 
@@ -130,7 +130,7 @@ NASA（米国航空宇宙局）は世界的によく知られた国家機関で�
 
 ## 3. ページ別機能
 
-### 3.1. [メインページ](https://dkssud-dus.github.io/webRedesign-NASA)
+### 3.1. [メインページ](https://annyeongee.github.io/project-nasa)
 
 -----
 

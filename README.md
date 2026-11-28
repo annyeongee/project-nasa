@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/project-nasa/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-nasa/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-nasa/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,9 +14,9 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://dkssud-dus.github.io/webRedesign-NASA/
-- 기획서 (Figma Slide): https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH/-webRedesin--NASA--Project-Brief-?node-id=20-20&t=2n4g4ziiCtdVFok9-1
-- 디자인 시안 (Figma): https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/-webRedesin--NASA--Design-Brief-?node-id=3-2&t=7sNxJu6YNCSrJyUJ-1
+- 바로가기 (Web-site): https://annyeongee.github.io/project-nasa/
+- 기획서 (Figma Slide): https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH
+- 디자인 시안 (Figma): https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -130,7 +130,7 @@ NASA(미국 항공우주국)는 전 세계적으로 잘 알려진 국가 기관�
 
 <br/>
 
-### [Main Page](https://dkssud-dus.github.io/webRedesign-NASA/)
+### [Main Page](https://annyeongee.github.io/project-nasa/)
 
 <details>
   <summary>Click to expand</summary>
@@ -238,7 +238,7 @@ NASA(미국 항공우주국)는 전 세계적으로 잘 알려진 국가 기관�
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: chae3929@gmail.com
 - LinkedIn: https://www.linkedin.com/in/dkssud-chaeyeon/
 

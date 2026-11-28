@@ -1,6 +1,6 @@
 -----
 
-[README](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README.md) | [README_en](https://github.com/dkssud-dus/webRedesign-NASA/blob/main/README_en.md)
+[README](https://github.com/annyeongee/project-nasa/blob/main/README.md) | [README_en](https://github.com/annyeongee/project-nasa/blob/main/README_en.md)
 
 <br/>
 
@@ -129,7 +129,7 @@ Core features were implemented using Three.js and JS, with study records (in Kor
 
 ## 3. Page-wise Features
 
-### 3.1. [Main Page](https://dkssud-dus.github.io/webRedesign-NASA)
+### 3.1. [Main Page](https://annyeongee.github.io/project-nasa)
 
 -----
 
